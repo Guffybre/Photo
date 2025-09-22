@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+service ImageAPI {
+    rpc GetListAlgorithmsNames (AlgorithmsNamesRequest) returns (AlgorithmsNames) {}
+}
+
+message AlgorithmsNamesRequest {
+    ...
+}
+
+message AlgorithmsNames {
+    repeated string algorithmName = 1;
+}
